@@ -1,0 +1,11 @@
+Example Run:
+Simple Calculator
+1. Add
+2. Subtract
+3. Multiply
+4. Divide
+5. Exit
+Choose an option: 1
+Enter first number: 5
+Enter second number: 7
+Result: 12.0
